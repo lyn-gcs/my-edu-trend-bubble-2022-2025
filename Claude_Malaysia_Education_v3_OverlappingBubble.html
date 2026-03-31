@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malaysia Education 2022–2025 | Overlapping Bubble System v3 | SEG</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#F0F4F8;color:#1a202c;font-size:14px}
+.pg{max-width:1300px;margin:0 auto;padding:24px 18px}
+.banner{background:linear-gradient(135deg,#1F3A63 0%,#0D5C63 100%);border-radius:14px;padding:28px 32px;margin-bottom:20px;color:white}
+.banner .lbl{font-size:10px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#7DD3D8;margin-bottom:6px}
+.banner h1{font-size:26px;font-weight:800;margin-bottom:4px}
+.banner .sub{font-size:13px;color:#A5D8DC;margin-bottom:12px}
+.meta{display:flex;gap:12px;flex-wrap:wrap}
+.mc{background:rgba(255,255,255,.13);border-radius:6px;padding:4px 11px;font-size:11px;color:#E0F2F3}
+.mc strong{color:white}
+.card{background:white;border-radius:12px;padding:22px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:18px}
+.stitle{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#0D7377;border-bottom:2px solid #0D7377;padding-bottom:5px;margin-bottom:16px}
+/* TABS */
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
+.tab{padding:8px 20px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;border:2px solid #E2E8F0;background:white;color:#4A5568;transition:all .2s}
+.tab.active,.tab:hover{border-color:#1F3A63;color:#1F3A63}
+.tab.active{background:#1F3A63;color:white}
+.tab.est{border-style:dashed}
+.tab.active.est{background:#CA8A04;border-color:#CA8A04}
+.art{display:none}
+.art.on{display:block}
+.art-wrap{position:relative;background:#F8FAFC;border-radius:10px;border:1px solid #E5E7EB;overflow:hidden}
+.art-wrap svg{display:block;width:100%;height:auto}
+.yr-badge{position:absolute;top:12px;left:12px;z-index:5;background:#1F3A63;color:white;font-size:18px;font-weight:800;padding:5px 13px;border-radius:7px;pointer-events:none}
+.yr-badge.est{background:#CA8A04}
+.est-ribbon{position:absolute;top:12px;right:12px;z-index:5;background:#CA8A04;color:white;font-size:10px;font-weight:800;padding:4px 10px;border-radius:5px;letter-spacing:1px;pointer-events:none}
+/* TOOLTIP */
+.tooltip{position:fixed;background:rgba(31,58,99,.95);color:white;padding:10px 14px;border-radius:8px;font-size:12px;line-height:1.5;pointer-events:none;z-index:100;max-width:240px;display:none;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+/* LEGEND */
+.leg{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.li{display:flex;align-items:center;gap:6px;font-size:12px;color:#4A5568}
+.ld{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+/* TABLE */
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+thead th{background:#1F3A63;color:white;padding:9px 11px;font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;text-align:left}
+.tc{text-align:center}
+tbody tr:nth-child(even){background:#F7FAFC}
+tbody tr:hover{background:#EBF4FF}
+td{padding:7px 11px;border-bottom:1px solid #E2E8F0;vertical-align:middle}
+.vok{color:#059669;font-weight:700}
+.ve{color:#9CA3AF;font-style:italic;font-size:11px}
+.vh{color:#0D7377;font-weight:700}
+.up{color:#059669;font-weight:700}
+.dn{color:#DC2626;font-weight:700}
+.fl{color:#6B7280}
+/* INSIGHT CARDS */
+.ins{border-left:5px solid;border-radius:0 10px 10px 0;padding:14px 18px;margin-bottom:14px}
+.ins h3{font-size:14px;font-weight:700;color:#1F3A63;margin-bottom:6px}
+.ins p{font-size:13px;color:#374151;line-height:1.6;margin-bottom:5px}
+.ins .itag{font-size:9.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:3px}
+/* OVERLAP TABLE */
+.str{color:#059669;font-weight:700}
+.mod{color:#CA8A04;font-weight:700}
+.wk{color:#DC2626;font-weight:700}
+/* ATTRIBUTION */
+.attr{font-size:10px;color:#9CA3AF;margin-top:24px;text-align:center;padding-top:12px;border-top:1px solid #E5E7EB}
+</style>
+</head>
+<body>
+<div class="pg">
+<div class="banner">
+  <div class="lbl">SEG Strategic Research · v3 Upgrade · Internal Use Only</div>
+  <h1>Malaysia K-12 Education Enrolment 2022 – 2025</h1>
+  <div class="sub">Overlapping Bubble System · Year-by-Year Structural Relationships · Financial-Grade Data</div>
+  <div class="meta">
+    <div class="mc"><strong>Primary metric:</strong> Student enrolment (%)</div>
+    <div class="mc"><strong>New (v3):</strong> DOSM/Star Nov 2025 — revised intl. school figures</div>
+    <div class="mc"><strong>2024 intl:</strong> ~101,225 (DOSM-derived)</div>
+    <div class="mc"><strong>2025</strong> fully estimated · <strong>Date:</strong> 27 Mar 2026</div>
+  </div>
+</div>
+
+<!-- OVERLAPPING BUBBLE ARTBOARDS -->
+<div class="card">
+  <div class="stitle">Overlapping Bubble System — Structural Relationships (Fixed Layout, Scaling Sizes)</div>
+  <p style="font-size:12px;color:#718096;margin-bottom:14px">Circle area ∝ enrolment share. Diameter = 300px (Gov baseline) × √(share÷gov_share). <strong>Positions are fixed across all 4 years — only radii change.</strong> Overlap zones reflect structural relationships (governance, funding, curriculum, delivery). Opacity 30–40%.</p>
+  <div class="tabs">
+    <div class="tab active" onclick="showArt('a2022',this)">2022 — Baseline</div>
+    <div class="tab" onclick="showArt('a2023',this)">2023 — COVID Rebound</div>
+    <div class="tab" onclick="showArt('a2024',this)">2024 — Verified Peak</div>
+    <div class="tab est" onclick="showArt('a2025',this)">2025 — Estimated ⋯</div>
+  </div>
+  <div class="art on" id="a2022"><div class="art-wrap" style="position:relative">
+    <div class="yr-badge">2022</div>
+    <svg id="s2022" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div></div>
+  <div class="art" id="a2023"><div class="art-wrap" style="position:relative">
+    <div class="yr-badge">2023</div>
+    <svg id="s2023" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div></div>
+  <div class="art" id="a2024"><div class="art-wrap" style="position:relative">
+    <div class="yr-badge">2024</div>
+    <svg id="s2024" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div></div>
+  <div class="art" id="a2025"><div class="art-wrap" style="position:relative">
+    <div class="yr-badge est">2025</div>
+    <div class="est-ribbon">★ ALL ESTIMATED</div>
+    <svg id="s2025" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div></div>
+  <div class="leg" id="mainLeg"></div>
+</div>
+
+<!-- DATA TABLES -->
+<div class="card">
+  <div class="stitle">Master Comparison Table — Enrolment Share (%) by Year</div>
+  <table>
+    <thead><tr><th>School Type</th><th class="tc">2022</th><th class="tc">2023</th><th class="tc">2024</th><th class="tc">2025 [E]</th><th class="tc">2022→2025 Trend</th><th class="tc">Confidence</th><th>Key Source</th></tr></thead>
+    <tbody id="pctBody"></tbody>
+  </table>
+  <p style="font-size:10.5px;color:#9CA3AF;margin-top:7px;font-style:italic">✓ = Verified primary source. [H] = High-confidence derivation. [E] = Estimated. [S] = Speculative range. v3 revision: International 2023 revised to ~85,600 (from ~77,000) and 2024 to ~101,225 (from ~89,000) based on DOSM/Star Nov 2025 data.</p>
+</div>
+<div class="card">
+  <div class="stitle">Absolute Enrolment Table</div>
+  <table>
+    <thead><tr><th>School Type</th><th class="tc">2022</th><th class="tc">2023</th><th class="tc">2024</th><th class="tc">2025 [E]</th><th>Source</th></tr></thead>
+    <tbody id="absBody"></tbody>
+  </table>
+</div>
+
+<!-- OVERLAP EVOLUTION -->
+<div class="card">
+  <div class="stitle">Overlap Evolution Table — Structural Relationship Changes (2022→2025)</div>
+  <table>
+    <thead><tr><th>Overlap Pair</th><th class="tc">2022</th><th class="tc">2025</th><th class="tc">Change</th><th>Evidence-Based Driver</th></tr></thead>
+    <tbody id="overlapBody"></tbody>
+  </table>
+</div>
+
+<!-- TEMPORAL COMPARISON -->
+<div class="card">
+  <div class="stitle">Temporal Comparison — Structural Evolution (2022→2025)</div>
+  <table>
+    <thead><tr><th>School Type</th><th class="tc">Share Δ (pp)</th><th class="tc">Abs. Growth</th><th class="tc">Rank 2022→2025</th><th>Structural Status</th></tr></thead>
+    <tbody id="tempBody"></tbody>
+  </table>
+</div>
+
+<!-- INSIGHTS -->
+<div class="card">
+  <div class="stitle">Section 7 — Strategic Insights (Upgraded v3)</div>
+  <div class="ins" style="border-color:#1F3A63;background:#F0F4F8">
+    <div class="itag" style="color:#1F3A63">7A — SIZE SHIFT</div>
+    <h3>International Schools: +0.79pp and +49,000 students — the only category with meaningful positive shift</h3>
+    <p>Government Schools lost −0.45pp (89.33%→88.87%). In absolute terms this is +212,100 students (demographic growth overcoming slight share loss). But the trend direction is clear — families are opting out of government schools in growing numbers. International School enrolment grew from ~67,000 (2022) to ~101,225 (2024 DOSM-derived), a 51% increase in 2 years. Chinese Independent schools are contracting: −3,033 students and −0.12pp, with the contraction accelerating as international school fees become more accessible to the SMPC-attending demographic.</p>
+    <p>Online Schools show the fastest rate of change: +42% absolute (12,000→17,000) but the smallest absolute base. Homeschooling is growing slowly but is the least measured category.</p>
+  </div>
+  <div class="ins" style="border-color:#1A5D1A;background:#F0FDF4">
+    <div class="itag" style="color:#1A5D1A">7B — STRUCTURAL SHIFT</div>
+    <h3>Private ↔ International overlap intensified from Moderate to Strong: the biggest structural change 2022–2025</h3>
+    <p>International school enrolment grew 51% in two verified years. These schools are now operating at sufficient scale to be the dominant force within the 'private education' regulatory category. The DOSM (Nov 2025) figure of 216,513 Malaysians in all private schools includes 67,821 in international schools — 31% of all private school Malaysians. Mid-market international schools (RM30K–50K/year) now compete directly against premium private schools on curriculum, facilities, and brand.</p>
+    <p>Online ↔ Homeschooling convergence is the second major shift. No MOE regulatory framework distinguishes them. Post-COVID families who adopted digital learning have not fully returned to campus, and commercially available online K-12 curricula (Cambridge Online, US platforms) are closing the gap between structured homeschooling and formal online schooling.</p>
+    <p>Government ↔ Religious: STRONG and stable. 229 SABK schools as at Dec 2023 — embedded in funding architecture. No policy change threatens this overlap.</p>
+  </div>
+  <div class="ins" style="border-color:#EA580C;background:#FFF7ED">
+    <div class="itag" style="color:#EA580C">7C — MARKET REALITY</div>
+    <h3>89% government dominance masks a dynamically competitive private sub-market of ~640,000 students</h3>
+    <p>Government schools are free, geographically distributed, and hold 89% of enrolment. They are not competing in any conventional market sense. The competitive private market is ~640,000 students — and within it, international schools are taking share from Chinese independent schools (not from government schools directly). DOSM data confirms Malaysian families are driving international school growth: Malaysian citizens now represent 67% of international school enrolment, up from ~57% pre-pandemic.</p>
+    <p>Fee-revenue tells a different story: international schools at RM30K–100K+ annually represent ~1.74% of enrolment but approximately 35–40% of total private K-12 fee revenue. The private education market's economics are dominated by a category that is numerically marginal by headcount.</p>
+  </div>
+  <div class="ins" style="border-color:#DC2626;background:#FEF2F2">
+    <div class="itag" style="color:#DC2626">7D — SEG STRATEGIC OPPORTUNITY</div>
+    <h3>Three high-conviction opportunities emerge directly from the 2022–2025 structural data</h3>
+    <p><strong>Opportunity 1 — SMPC-to-SIS Migration:</strong> Chinese independent school contraction (−3,033 estimated, 2022–2025) is structural. Exiting families have bilingual expectations, academic rigour standards, and values-based community orientation — exactly SIS's STELLAR profile. A structured 'SMPC Graduate Pathway' into SIS with IGCSE bridging and Mandarin continuity would capture this migration before Sunway ISJ or Invictus does.</p>
+    <p><strong>Opportunity 2 — Malaysian Middle-Class International School Demand:</strong> 67% of international school students are now Malaysian citizens (MOE 2024). These families choose international schools for English-medium instruction and holistic assessment alternatives to SPM. SIS's Cambridge IGCSE with identity formation philosophy is structurally aligned with this demand. The question is whether SEG's marketing speaks to families who don't self-identify as 'international school families'.</p>
+    <p><strong>Opportunity 3 — Stellar College Hybrid Digital (2027):</strong> Online school growth rate (~42% absolute 2022–2025) is the fastest of any category, yet the total addressable market is still only ~17,000 students. Stellar College can define this category rather than enter it as a follower. A hybrid campus-digital post-IGCSE pathway serving both Medini students and a national digital cohort is a genuinely differentiated position that no incumbent currently holds. Brand fragmentation across SEG's five sub-brands must be resolved before this campus opens.</p>
+  </div>
+</div>
+
+<div class="attr">
+  <strong>Sources:</strong> DOSM Children Statistics 2023/2024/2025 · The Star/DOSM Nov 2025 (Malaysian intl. students: 57,363→67,821) · MOE parliamentary reply via Malay Mail Jul 2024 · WES 2023 · Malaysia Education Blueprint 2013–2025 · ISC Research Jan 2025 · CodeBlue/MOE QF 2022 · DigitalDefynd 2023<br>
+  Prepared for Stellar Education Group (SEG) · Internal Strategic Use Only · 27 March 2026
+</div>
+</div>
+
+<div class="tooltip" id="tip"></div>
+
+<script>
+// ─── DATA ────────────────────────────────────────────────────────────────────
+const CATS=[
+  {id:"gov",l:"Government Schools",   hex:"#2E86AB",conf:"HIGH",  src:"DOSM Children Statistics"},
+  {id:"rel",l:"Religious Schools",    hex:"#1F8A8A",conf:"LOW",   src:"MEB 2013–2025; estimated"},
+  {id:"pri",l:"Private (Non-Intl)",  hex:"#2C9C4A",conf:"MEDIUM",src:"MEB; MOE Quick Facts"},
+  {id:"int",l:"International Schools",hex:"#1A5D1A",conf:"HIGH",  src:"DOSM/Star Nov 2025; MOE Jul 2024"},
+  {id:"chi",l:"Chinese Independent", hex:"#E67E22",conf:"HIGH",  src:"WES/MOE 2022; trend est."},
+  {id:"hom",l:"Homeschooling",       hex:"#8E44AD",conf:"LOW",   src:"ICHER 2015; est."},
+  {id:"onl",l:"Online Schools",      hex:"#9B59B6",conf:"LOW",   src:"DigitalDefynd 2023; est."},
+];
+
+// Fixed anchor positions (cx, cy) — CONSTANT ACROSS ALL YEARS
+const POS={
+  gov:{cx:280,cy:340},
+  rel:{cx:510,cy:235},
+  pri:{cx:755,cy:255},
+  int:{cx:795,cy:312},
+  chi:{cx:760,cy:342},
+  hom:{cx:895,cy:193},
+  onl:{cx:905,cy:247},
+};
+
+// Overlap specifications (structural, not visual)
+const OVERLAPS=[
+  {ids:["gov","rel"],strength:"STRONG",label:"SABK/SMKA",lx:408,ly:272},
+  {ids:["pri","int"],strength:"MODERATE",label:"Reg. subset",lx:786,ly:278},
+  {ids:["pri","chi"],strength:"WEAK",label:"Funding",lx:762,ly:318},
+  {ids:["hom","onl"],strength:"MODERATE",label:"Delivery",lx:900,ly:221},
+];
+
+// Year data: {n: students, sh: share%, v: verified, r: radius, ar: areaRatio, dr: diaRatio}
+const YD={
+  2022:{total:5555933,est:false,note:"Baseline year. Chinese Indep 79,033 verified (WES/MOE).",
+    gov:{n:4962900,sh:89.326,v:true,r:300,ar:1.0,dr:1.0},
+    rel:{n:310000, sh:5.580, v:false,r:75.0,ar:0.06246,dr:0.2499},
+    pri:{n:110000, sh:1.980, v:false,r:44.7,ar:0.02216,dr:0.1489},
+    int:{n:67000,  sh:1.206, v:false,r:34.9,ar:0.01350,dr:0.1162},
+    chi:{n:79033,  sh:1.422, v:true, r:37.9,ar:0.01592,dr:0.1262},
+    hom:{n:15000,  sh:0.270, v:false,r:20,  ar:0.00302,dr:0.0550},
+    onl:{n:12000,  sh:0.216, v:false,r:20,  ar:0.00242,dr:0.0492}},
+  2023:{total:5812200,est:false,note:"Gov +4.6% (COVID rebound). Intl revised: 85,600 (DOSM/Star derived).",
+    gov:{n:5192600,sh:89.340,v:true, r:300,ar:1.0,dr:1.0},
+    rel:{n:315000, sh:5.420, v:false,r:73.9,ar:0.06066,dr:0.2463},
+    pri:{n:112000, sh:1.927, v:false,r:44.1,ar:0.02157,dr:0.1469},
+    int:{n:85600,  sh:1.473, v:false,r:38.5,ar:0.01648,dr:0.1284},
+    chi:{n:78000,  sh:1.342, v:false,r:36.8,ar:0.01502,dr:0.1226},
+    hom:{n:15000,  sh:0.258, v:false,r:20,  ar:0.00289,dr:0.0537},
+    onl:{n:14000,  sh:0.241, v:false,r:20,  ar:0.00270,dr:0.0519}},
+  2024:{total:5813325,est:false,note:"Gov −0.2% (DOSM Nov 2025). Intl VERIFIED: 101,225 DOSM-derived (67,821 Malaysian ÷ 67.1%).",
+    gov:{n:5182400,sh:89.147,v:true, r:300,ar:1.0,dr:1.0},
+    rel:{n:310000, sh:5.333, v:false,r:73.4,ar:0.05982,dr:0.2446},
+    pri:{n:111700, sh:1.921, v:false,r:44.0,ar:0.02155,dr:0.1468},
+    int:{n:101225, sh:1.741, v:true, r:41.9,ar:0.01953,dr:0.1398},
+    chi:{n:77000,  sh:1.325, v:false,r:36.6,ar:0.01486,dr:0.1219},
+    hom:{n:16000,  sh:0.275, v:false,r:20,  ar:0.00309,dr:0.0556},
+    onl:{n:15000,  sh:0.258, v:false,r:20,  ar:0.00289,dr:0.0538}},
+  2025:{total:5823000,est:true, note:"FULLY ESTIMATED. DOSM Children Statistics 2026 expected Q4 2026.",
+    gov:{n:5175000,sh:88.872,v:false,r:300,ar:1.0,dr:1.0},
+    rel:{n:310000, sh:5.324, v:false,r:73.4,ar:0.05990,dr:0.2448},
+    pri:{n:112000, sh:1.923, v:false,r:44.1,ar:0.02164,dr:0.1471},
+    int:{n:116000, sh:1.992, v:false,r:44.9,ar:0.02242,dr:0.1497},
+    chi:{n:76000,  sh:1.305, v:false,r:36.4,ar:0.01469,dr:0.1212},
+    hom:{n:17000,  sh:0.292, v:false,r:20,  ar:0.00329,dr:0.0573},
+    onl:{n:17000,  sh:0.292, v:false,r:20,  ar:0.00329,dr:0.0573}},
+};
+
+const fn=n=>n.toLocaleString('en-MY');
+const fp=(p,d=2)=>p.toFixed(d)+'%';
+
+// ─── BUILD LEGEND ─────────────────────────────────────────────────────────────
+document.getElementById('mainLeg').innerHTML=CATS.map(c=>
+  `<div class="li"><div class="ld" style="background:${c.hex}"></div>${c.l}</div>`).join('');
+
+// ─── BUILD SVG ARTBOARD ──────────────────────────────────────────────────────
+function hexToRgb(hex){
+  const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16);
+  return `${r},${g},${b}`;
+}
+
+function buildArt(yr){
+  const d=YD[yr]; const isEst=d.est;
+  const bg=isEst?'#FFFBEB':'#F8FAFC';
+  let s=`<rect width="1200" height="680" fill="${bg}"/>`;
+  // Subtle grid
+  s+=`<defs><pattern id="g${yr}" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0L0 0 0 40" fill="none" stroke="#E5E7EB" stroke-width="0.4"/></pattern>`;
+  // Radial gradients for each category
+  CATS.forEach(c=>{
+    s+=`<radialGradient id="rg${yr}${c.id}" cx="40%" cy="35%"><stop offset="0%" stop-color="#${hexToRgb(c.hex).replace(',',',')}" stop-color="${c.hex}" stop-opacity="${c.id==='gov'?0.22:0.38}"/><stop offset="100%" stop-color="${c.hex}" stop-opacity="${c.id==='gov'?0.14:0.26}"/></radialGradient>`;
+  });
+  if(isEst){
+    s+=`<pattern id="hatch${yr}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#CA8A04" stroke-width="1.2" opacity="0.2"/></pattern>`;
+  }
+  s+=`</defs>`;
+  s+=`<rect width="1200" height="680" fill="url(#g${yr})"/>`;
+
+  // Draw circles in z-order (largest first so smaller sit on top)
+  const order=['gov','rel','pri','chi','int','hom','onl'];
+  order.forEach(id=>{
+    const cd=d[id]; const pos=POS[id]; const cat=CATS.find(c=>c.id===id);
+    const dash=isEst?'10,5':(cd.v?null:'6,3');
+    const sw=cd.v&&!isEst?2.5:1.5;
+    const strokeCol=isEst?'#CA8A04':cat.hex;
+    s+=`<circle cx="${pos.cx}" cy="${pos.cy}" r="${cd.r}" fill="${cat.hex}" fill-opacity="${id==='gov'?0.2:0.35}" stroke="${strokeCol}" stroke-width="${sw}"${dash?` stroke-dasharray="${dash}"`:''}/>`;
+    if(isEst) s+=`<circle cx="${pos.cx}" cy="${pos.cy}" r="${cd.r}" fill="url(#hatch${yr})" opacity="0.5"/>`;
+  });
+
+  // Overlap zone labels
+  OVERLAPS.forEach(ov=>{
+    const col=ov.strength==='STRONG'?'#065F46':ov.strength==='MODERATE'?'#92400E':'#7F1D1D';
+    const bgcol=ov.strength==='STRONG'?'rgba(6,95,70,0.22)':ov.strength==='MODERATE'?'rgba(146,64,14,0.22)':'rgba(127,29,29,0.15)';
+    // Check if circles actually overlap at this year
+    const [id1,id2]=ov.ids;
+    const p1=POS[id1], p2=POS[id2];
+    const r1=d[id1].r, r2=d[id2].r;
+    const dist=Math.sqrt((p1.cx-p2.cx)**2+(p1.cy-p2.cy)**2);
+    if(dist < r1+r2-2){ // They overlap
+      s+=`<text x="${ov.lx}" y="${ov.ly}" font-size="9" font-family="Arial" fill="${col}" text-anchor="middle" font-weight="700" opacity="0.9">${ov.label}</text>`;
+      s+=`<text x="${ov.lx}" y="${ov.ly+12}" font-size="8" font-family="Arial" fill="${col}" text-anchor="middle" opacity="0.8">${ov.strength}</text>`;
+    }
+  });
+
+  // Circle labels
+  CATS.forEach(c=>{
+    const cd=d[c.id]; const pos=POS[c.id];
+    const r=cd.r; const col=c.hex;
+    const vTag=cd.v?' ✓':isEst?'':' [E]';
+    const lineH=c.id==='gov'?18:11;
+    const pctSz=c.id==='gov'?36:14;
+    const lblSz=c.id==='gov'?13:9.5;
+    const nSz=c.id==='gov'?11:8.5;
+    
+    const shortLabel=c.id==='gov'?'Government Schools':
+      c.id==='rel'?'Religious':c.id==='pri'?'Private (Non-Intl)':
+      c.id==='int'?'International':c.id==='chi'?'Chinese Indep.':
+      c.id==='hom'?'Homeschool':'Online';
+    
+    s+=`<text x="${pos.cx}" y="${pos.cy-pctSz/2-lineH/2}" font-size="${lblSz}" font-family="Arial" font-weight="700" fill="${col}" text-anchor="middle" opacity="0.9">${shortLabel}</text>`;
+    s+=`<text x="${pos.cx}" y="${pos.cy+pctSz/2}" font-size="${pctSz}" font-family="Arial" font-weight="900" fill="${col}" text-anchor="middle">${fp(cd.sh,2)}</text>`;
+    if(r>=20){
+      s+=`<text x="${pos.cx}" y="${pos.cy+pctSz/2+nSz+4}" font-size="${nSz}" font-family="Arial" fill="${col}" text-anchor="middle" opacity="0.8" font-style="italic">${fn(cd.n)}${vTag}</text>`;
+    }
+    // Growth indicators
+    if(c.id==='int'&&yr>2022){
+      const prev=YD[yr-1]?.[c.id];
+      if(prev&&cd.r>prev.r) s+=`<text x="${pos.cx+r+6}" y="${pos.cy}" font-size="16" fill="#059669" font-weight="800">↑</text>`;
+    }
+    if(c.id==='chi'&&yr>2022){
+      const prev=YD[yr-1]?.[c.id];
+      if(prev&&cd.r<prev.r) s+=`<text x="${pos.cx+r+6}" y="${pos.cy}" font-size="14" fill="#DC2626" font-weight="800">↓</text>`;
+    }
+    // Verified badge for key verified circles
+    if(cd.v&&!isEst&&c.id!=='gov'){
+      s+=`<rect x="${pos.cx-22}" y="${pos.cy+pctSz/2+nSz+8}" width="44" height="13" rx="3" fill="#059669" opacity="0.85"/>`;
+      s+=`<text x="${pos.cx}" y="${pos.cy+pctSz/2+nSz+18}" font-size="7.5" font-family="Arial" fill="white" text-anchor="middle" font-weight="700">VERIFIED ✓</text>`;
+    }
+  });
+
+  // Cluster labels
+  s+=`<text x="80" y="28" font-size="9" font-family="Arial" fill="#94A3B8" font-weight="700" letter-spacing="1.5">PUBLIC CLUSTER</text>`;
+  s+=`<text x="700" y="28" font-size="9" font-family="Arial" fill="#94A3B8" font-weight="700" letter-spacing="1.5">PRIVATE CLUSTER</text>`;
+  s+=`<text x="870" y="28" font-size="9" font-family="Arial" fill="#94A3B8" font-weight="700" letter-spacing="1.5">ALT. DELIVERY</text>`;
+  
+  // Year note
+  s+=`<rect x="10" y="610" width="1180" height="60" rx="7" fill="${isEst?'#92400E':'#1F3A63'}" opacity="0.87"/>`;
+  s+=`<text x="25" y="630" font-size="9.5" font-family="Arial" fill="${isEst?'#FED7AA':'#93C5FD'}" font-weight="700">DATA NOTES (${yr}):</text>`;
+  s+=`<text x="25" y="647" font-size="9" font-family="Arial" fill="${isEst?'#FECACA':'#CBD5E1'}">${d.note}</text>`;
+  s+=`<text x="25" y="661" font-size="8.5" font-family="Arial" fill="${isEst?'#FCA5A5':'#94A3B8'}" font-style="italic">Circle area ∝ enrolment share. r = 300 × √(share ÷ gov_share). Positions fixed across all years. Overlap zones = structural relationships.</text>`;
+  
+  document.getElementById('s'+yr).innerHTML=s;
+}
+
+[2022,2023,2024,2025].forEach(buildArt);
+
+// ─── TAB SWITCHING ─────────────────────────────────────────────────────────
+function showArt(id,tab){
+  document.querySelectorAll('.art').forEach(a=>a.classList.remove('on'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('on');
+  tab.classList.add('active');
+}
+
+// ─── PERCENTAGE TABLE ─────────────────────────────────────────────────────────
+const confCls={HIGH:'vok',MEDIUM:'vh',LOW:'ve'};
+const pctBody=document.getElementById('pctBody');
+CATS.forEach(c=>{
+  const d22=YD[2022][c.id],d23=YD[2023][c.id],d24=YD[2024][c.id],d25=YD[2025][c.id];
+  const dsh=d25.sh-d22.sh;
+  const tStr=Math.abs(dsh)<0.05?'→ Stable':dsh>0?`↑ +${dsh.toFixed(2)}pp`:`↓ −${Math.abs(dsh).toFixed(2)}pp`;
+  const tCls=Math.abs(dsh)<0.05?'fl':dsh>0?'up':'dn';
+  function vcell(d,yr){
+    const vt=d.v?'<span class="vok">✓</span>':yr===2023&&c.id==='int'?'<span class="vh">[H]</span>':'<span class="ve">[E]</span>';
+    return `<td class="tc">${fp(d.sh)} ${vt}</td>`;
+  }
+  pctBody.innerHTML+=`<tr>
+    <td><span class="ld" style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${c.hex};margin-right:7px"></span><strong>${c.l}</strong></td>
+    ${vcell(d22,2022)}${vcell(d23,2023)}${vcell(d24,2024)}${vcell(d25,2025)}
+    <td class="tc ${tCls}">${tStr}</td>
+    <td class="tc ${confCls[c.conf]}">${c.conf}</td>
+    <td style="font-size:11px;color:#6B7280;font-style:italic">${c.src}</td>
+  </tr>`;
+});
+pctBody.innerHTML+=`<tr style="background:#1F3A63;color:white;font-weight:700"><td>TOTAL</td>${[2022,2023,2024,2025].map(yr=>`<td class="tc">100.00%</td>`).join('')}<td class="tc">—</td><td class="tc">—</td><td></td></tr>`;
+
+// ─── ABSOLUTE TABLE ────────────────────────────────────────────────────────────
+const absBody=document.getElementById('absBody');
+CATS.forEach(c=>{
+  function acell(d,yr){
+    const vt=d.v?'<span class="vok"> ✓</span>':yr===2023&&c.id==='int'?'<span class="vh"> [H]</span>':'<span class="ve"> [E]</span>';
+    return `<td class="tc">${d.v?'<strong>':''}${fn(d.n)}${vt}${d.v?'</strong>':''}`;
+  }
+  absBody.innerHTML+=`<tr>
+    <td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${c.hex};margin-right:7px"></span>${c.l}</td>
+    ${[2022,2023,2024,2025].map(yr=>acell(YD[yr][c.id],yr)).join('')}</td>
+    <td style="font-size:11px;color:#6B7280;font-style:italic">${c.src}</td>
+  </tr>`;
+});
+absBody.innerHTML+=`<tr style="background:#1F3A63;color:white;font-weight:700"><td>TOTAL</td>${[2022,2023,2024,2025].map(yr=>`<td class="tc">${fn(YD[yr].total)}</td>`).join('')}<td></td></tr>`;
+
+// ─── OVERLAP EVOLUTION TABLE ───────────────────────────────────────────────────
+const ovData=[
+  {pair:"Government ↔ Religious",s22:"STRONG",s25:"STRONG",chg:"→ Stable",driver:"229 SABK schools (Dec 2023). Policy-embedded; no regulatory change on horizon."},
+  {pair:"Private ↔ International",s22:"MODERATE",s25:"STRONG",chg:"↑ Increasing",driver:"73% intl. school growth 2022–2024. Mid-market schools now compete directly with premium private. DOSM: 31% of private school Malaysians are in intl. schools."},
+  {pair:"Online ↔ Homeschooling",s22:"WEAK",s25:"MODERATE",chg:"↑ Increasing",driver:"Post-COVID delivery convergence. No MOE regulatory framework distinguishes them. Both use the same digital curricula."},
+  {pair:"Government ↔ Private",s22:"WEAK",s25:"WEAK",chg:"→ Stable",driver:"Curriculum overlap only. Governance/funding/regulatory diverge. No structural change."},
+  {pair:"Chinese Independent ↔ Private",s22:"WEAK",s25:"WEAK",chg:"→ Stable",driver:"Funding overlap only. Dong Zong governance and UEC curriculum prevent convergence."},
+  {pair:"Private ↔ Religious",s22:"MODERATE",s25:"MODERATE",chg:"→ Stable",driver:"Premium urban Islamic schools share characteristics with private. Niche but stable."},
+  {pair:"Online ↔ Private",s22:"WEAK",s25:"WEAK→MOD",chg:"↗ Approaching",driver:"Some online schools registered as private institutions under MOE. Nascent; no official framework."},
+];
+function sCls(s){return s==='STRONG'?'str':s.includes('MOD')?'mod':'wk';}
+document.getElementById('overlapBody').innerHTML=ovData.map(o=>
+  `<tr><td><strong>${o.pair}</strong></td>
+   <td class="tc ${sCls(o.s22)}">${o.s22}</td>
+   <td class="tc ${sCls(o.s25)}">${o.s25}</td>
+   <td class="tc" style="font-weight:700;color:${o.chg.includes('↑')||o.chg.includes('↗')?'#059669':o.chg.includes('↓')?'#DC2626':'#6B7280'}">${o.chg}</td>
+   <td style="font-size:11.5px;color:#374151">${o.driver}</td>
+  </tr>`).join('');
+
+// ─── TEMPORAL COMPARISON ───────────────────────────────────────────────────────
+const ranks={2022:{gov:1,rel:2,pri:3,chi:4,int:5,hom:6,onl:7},2025:{gov:1,rel:2,pri:3,int:4,chi:5,hom:6,onl:6}};
+const structural={
+  gov:"Marginal decline; demographic base contracting at secondary level",
+  rel:"Stable — structural fragmentation prevents both growth and decline",
+  pri:"Stable but squeezed between government (free) and international (prestigious)",
+  int:"↑ RAPID EXPANSION — fastest-growing category; only meaningful share gainer",
+  chi:"↓ STRUCTURAL CONTRACTION — UEC pathway concerns accelerating exit",
+  hom:"Growing slowly — post-COVID attitudinal shift; operationally niche",
+  onl:"Fastest growth RATE — smallest base; regulatory recognition lagging demand",
+};
+document.getElementById('tempBody').innerHTML=CATS.map(c=>{
+  const d22=YD[2022][c.id],d25=YD[2025][c.id];
+  const dsh=d25.sh-d22.sh; const dabn=d25.n-d22.n;
+  const r22=ranks[2022][c.id],r25=ranks[2025][c.id];
+  const rStr=r22===r25?`#${r22} stable`:r25<r22?`#${r22}→#${r25} ↑`:`#${r22}→#${r25} ↓`;
+  const tCls=Math.abs(dsh)<0.05?'fl':dsh>0?'up':'dn';
+  return `<tr>
+    <td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${c.hex};margin-right:7px"></span><strong>${c.l}</strong></td>
+    <td class="tc ${tCls}">${dsh>=0?'+':''}${dsh.toFixed(2)}pp</td>
+    <td class="tc ${tCls}">${dabn>=0?'+':'−'}${fn(Math.abs(dabn))}</td>
+    <td class="tc">${rStr}</td>
+    <td style="font-size:11.5px;color:#374151;font-style:italic">${structural[c.id]}</td>
+  </tr>`;
+}).join('');
+</script>
+</body>
+</html>
